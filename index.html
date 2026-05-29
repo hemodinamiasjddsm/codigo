@@ -141,7 +141,7 @@ border-radius:8px;
 
 </div>
 
-<h2>Hospital Nacional El Salvador</h2>
+<h2>Hospital Nacional San Juan De Dios, San Miguel</h2>
   
 <label>0. Fecha y hora de llamada</label>
 <input type="datetime-local" id="llamada">
@@ -152,7 +152,15 @@ border-radius:8px;
 
 <option></option>
 
-<option>H.N. El Salvador</option>
+<option>H.N. "San Pedro", Usulután</option>
+<option>H.N. De Jiquilisco, Usulután</option>
+<option>H.N. "Dr. Jorge Arturo Mena", Santiago de María</option>
+<option>H.N. "San Juan de Dios", San Miguel</option>
+<option>H.N. Nueva Guadalupe, San Miguel</option>
+<option>H.N. "Monseñor Oscar Arnulfo Romero y Galdámez", Ciudad Barrios</option>
+<option>H.N. "Dr. Héctor Antonio Hernández Flores", San Francisco Gotera</option>
+<option>H.N. De La Unión</option>
+<option>H.N. Santa Rosa de Lima</option>
 <option>H.N. "Dr. Juan Jose Fernandez", Zacamil</option>
 <option>H.N. "Dr. Luis Edmundo Vasquez", Chalatenango</option>
 <option>H.N. Neumologico "Dr. Jose Saldaña"</option>
@@ -173,16 +181,8 @@ border-radius:8px;
 <option>H.N. "Santa Teresa", Zacatecoluca, La Paz</option>
 <option>H.N. "San Jerónimo Emiliani", Sensuntepeque</option>
 <option>H.N. "Dr. José Luís Saca", Ilobasco</option>
-<option>H.N. "San Pedro", Usulután</option>
-<option>H.N. De Jiquilisco, Usulután</option>
-<option>H.N. "Dr. Jorge Arturo Mena", Santiago de María</option>
-<option>H.N. "San Juan de Dios", San Miguel</option>
-<option>H.N. Nueva Guadalupe, San Miguel</option>
-<option>H.N. "Monseñor Oscar Arnulfo Romero y Galdámez", Ciudad Barrios</option>
-<option>H.N. "Dr. Héctor Antonio Hernández Flores", San Francisco Gotera</option>
-<option>H.N. De La Unión</option>
-<option>H.N. Santa Rosa de Lima</option>
 <option>H.N. Rosales</option>
+<option>H.N. El Salvador</option>
 
 </select>
 
@@ -505,9 +505,9 @@ border-radius:8px;
 <select id="destino" style="width:100%">
 
 <option></option>
-<option>Sala de Cateterismo HNES, por porton 1, sin pasar por Emergencias</option>
-<option>Unidad de Emergencia HNES y posterior ingreso a Servicio de Cardiologia</option>
-<option>Unidad de Emergencia HNES y posterior ingreso a Unidad de Cuidados Intensivos</option>  
+<option>Sala de Cateterismo San Juan de Dios San Miguel</option>
+<option>Unidad de Emergencia SJDD San Miguel y posterior ingreso a Servicio de Medicina</option>
+<option>Unidad de Emergencia SJDD San Miguel y posterior ingreso a Unidad Maxima Urgencia/UCI</option>  
 
 </select> 
   
@@ -1145,7 +1145,7 @@ function generarMensajePaciente(){
 
 let mensaje = 
 "Su paciente ha sido aceptado para " + val("resolucion") + ", le comparto las indicaciones a seguir:\n\n" +
-"- Llenar el siguiente formulario con la información de su paciente: https://forms.gle/eRAWQZaQwkAWk5JV9\n" +
+"- Llenar el siguiente formulario con la información de su paciente: https://forms.gle/GAWi33MbY6tf3HWB6\n" +
 "- No hacer referencia por el SIS, hacerlo solamente en físico y entregarlo en sala de cateterismo\n" +
 "- " + val("destino") + "\n" +
 "- Paciente debe venir acompañado por médico y personal de enfermeria.\n" +
@@ -1155,7 +1155,7 @@ let mensaje =
 "- Enviar RESUMEN MÉDICO por este medio.\n" +
 "- El paciente debe acudir rasurado de ambas ingles y ambas muñecas.\n" +
 "- Si el paciente tiene goteo de nitroglicerina, traer con dos accesos venosos un N°18 y un N°20°.\n" +
-"- Si el paciente se encuentra con aminas, colocar CVC.\n\n" +
+"- Si el paciente se encuentra con aminas, colocar CVC. (Si el establecimiento cuenta con la capacidad)\n\n" +
 "Recuerde ademas: " + val("comentarios");
 
 document.getElementById("mensajePaciente").innerText = mensaje;
